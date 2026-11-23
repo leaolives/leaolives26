@@ -1,8 +1,8 @@
 // --- 1. CONFIGURAÇÃO DOS JOGOS ---
 const matches = {
   fortaleza: {
-    title: "Criciuma x Fortaleza",
-    meta: "22/11 • 16:00",
+    title: "Fortaleza x Criciuma",
+    meta: "28/11 • 20:00",
     players: [
       {
         type: "hls",
