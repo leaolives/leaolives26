@@ -5,19 +5,19 @@ const matches = {
     meta: "28/11 • 20:00",
     players: [
       {
-        type: "hls",
+        type: "iframe",
         engine: "clappr",
-        url: "https://cdn-aovivo-atualplay.nxtv.com.br/ESPN/tracks-v1a1/mono.ts.m3u8"
+        url: "https://rdcanais.org/sportv?autoplay=1&mute=0"
       },
       {
         type: "iframe",
         engine: "clappr",
-        url: "https://playerembedcanais.site/espn/"
+        url: "https://rdcanais.org/premiereclubes?autoplay=1&mute=0"
       },
       {
         type: "iframe",
         engine: "clappr",
-        url: "https://www.youtube.com/embed/e6Wabr6pHMs?si=oGOIWrKXpJf84pHS"
+        url: "https://rdcanais.org/premiere8?autoplay=1&mute=0"
       }
     ]
   },
@@ -27,9 +27,9 @@ const matches = {
     meta: "14/11 • 16:30",
     players: [
       {
-        type: "iframe",
+        type: "hls",
         engine: "clappr",
-        url: "https://www.youtube.com/embed/tbBHNdnt78A?si=Ym7JIF_TAMIjOGwn"
+        url: "https://cdn-aovivo-atualplay.nxtv.com.br/ESPN/tracks-v1a1/mono.ts.m3u8"
       },
       {
         type: "iframe",
