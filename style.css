@@ -1558,3 +1558,77 @@ body.team-fortaleza .player-btn.active-player small {
   .mosaico-cta-info h3 { font-size: 27px; }
   .mosaico-cta-btn { justify-content: center; }
 }
+
+/* Título da classificação */
+.table-container .section-title {
+  font-size: clamp(25px, 4vw, 32px);
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+/* Botões de seleção */
+.table-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  max-width: 380px;
+  margin: 20px auto 25px;
+}
+
+.table-tab {
+  flex: 1;
+  min-width: 0;
+  height: 54px;
+  padding: 0 20px;
+
+  background: #202630;
+  color: #c5cbd3;
+
+  border: 1px solid #343c48;
+  border-radius: 9px;
+
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.table-tab:hover {
+  background: #303946;
+  color: #fff;
+}
+
+.table-tab.active {
+  background: #3a424e;
+  border-color: #596474;
+  color: #fff;
+}
+
+/* Título da competição */
+.table-league-title {
+  text-align: center;
+  font-size: 19px;
+  font-weight: 600;
+  color: #e5e7eb;
+  margin: 25px 0 18px;
+}
+
+@media (max-width: 480px) {
+  .table-tabs {
+    max-width: 340px;
+    gap: 10px;
+  }
+
+  .table-tab {
+    height: 50px;
+    font-size: 15px;
+    padding: 0 12px;
+  }
+}

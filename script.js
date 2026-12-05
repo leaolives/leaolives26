@@ -12,7 +12,7 @@ const matches = {
       {
         type: "iframe",
         engine: "clappr",
-        url: "https://rdcanais.org/premiereclubes?autoplay=1&mute=0"
+        url: "https://play.damitv.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb9f75401ab.m3u8&name=Premier%20Brasil"
       },
       {
         type: "iframe",
@@ -360,4 +360,47 @@ function isSmartTV() {
     ua.includes("vidaa") ||
     ua.includes("aftt")
   );
+}
+
+const leagueTables = {
+  "serie-a": {
+    title: "Brasileirão Série A",
+    iframeTitle: "Classificação Série A",
+    src: "https://widgets.sofascore.com/en/embed/tournament/83/season/87678/standings/Brasileiro%20Serie%20A%202026?widgetTitle=Brasileiro%20Serie%20A%202026&showCompetitionLogo=true",
+    credit: "https://www.sofascore.com/football/tournament/brazil/brasileirao-serie-a/325#id:87678"
+  },
+
+  "serie-b": {
+    title: "Brasileirão Série B",
+    iframeTitle: "Classificação Série B",
+    src: "https://widgets.sofascore.com/en/embed/tournament/1449/season/89840/standings/Brasileiro%20Serie%20B%202026?widgetTitle=Brasileiro%20Serie%20B%202026&showCompetitionLogo=true",
+    credit: "https://www.sofascore.com/football/tournament/brazil/brasileirao-serie-b/390#id:89840"
+  }
+};
+
+const leagueButtons = document.querySelectorAll(".table-tab");
+
+if (leagueButtons.length > 0) {
+  leagueButtons.forEach(button => {
+    button.addEventListener("click", () => {
+      const league = button.dataset.league;
+      const table = leagueTables[league];
+
+      if (!table) return;
+
+      document.getElementById("table-league-title").textContent = table.title;
+
+      const iframe = document.getElementById("sofa-standings");
+      iframe.src = table.src;
+      iframe.title = table.iframeTitle;
+
+      document.getElementById("table-credit-link").href = table.credit;
+
+      leagueButtons.forEach(btn => {
+        const selected = btn === button;
+        btn.classList.toggle("active", selected);
+        btn.setAttribute("aria-pressed", selected);
+      });
+    });
+  });
 }
