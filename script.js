@@ -364,14 +364,14 @@ function isSmartTV() {
 
 const leagueTables = {
   "serie-a": {
-    title: "Brasileirão Série A",
+    title: "",
     iframeTitle: "Classificação Série A",
     src: "https://widgets.sofascore.com/en/embed/tournament/83/season/87678/standings/Brasileiro%20Serie%20A%202026?widgetTitle=Brasileiro%20Serie%20A%202026&showCompetitionLogo=true",
     credit: "https://www.sofascore.com/football/tournament/brazil/brasileirao-serie-a/325#id:87678"
   },
 
   "serie-b": {
-    title: "Brasileirão Série B",
+    title: "",
     iframeTitle: "Classificação Série B",
     src: "https://widgets.sofascore.com/en/embed/tournament/1449/season/89840/standings/Brasileiro%20Serie%20B%202026?widgetTitle=Brasileiro%20Serie%20B%202026&showCompetitionLogo=true",
     credit: "https://www.sofascore.com/football/tournament/brazil/brasileirao-serie-b/390#id:89840"
