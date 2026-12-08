@@ -17,7 +17,7 @@ const matches = {
       {
         type: "iframe",
         engine: "clappr",
-        url: "https://rdcanais.org/premiere8?autoplay=1&mute=0"
+        url: "https://play.damitv.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F6bfdfa6321.m3u8&name=CBS%20Sports%20Golazo"
       }
     ]
   },
