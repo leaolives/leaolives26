@@ -1,8 +1,8 @@
 // --- 1. CONFIGURAÇÃO DOS JOGOS ---
 const matches = {
   fortaleza: {
-    title: "Voltamos em 2027",
-    meta: "- • -",
+    title: "Fortaleza x Itapipoca",
+    meta: "06/01 • 21:30",
     players: [
       {
         type: "iframe",
@@ -23,8 +23,8 @@ const matches = {
   },
 
   ceara: {
-    title: "Crb x Ceará",
-    meta: "14/11 • 16:30",
+    title: "Horizonte x Ceará",
+    meta: "05/01 • 21:00",
     players: [
       {
         type: "hls",
